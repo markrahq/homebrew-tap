@@ -1,9 +1,9 @@
 cask "markra" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.14.12"
-  sha256 arm: "6b15bbe942854199cf717590cb471c3e116753706cb425236a31b38973592abc",
-         intel: "6b6ff4ec043d81591eb1c3c681a9bec3c6f74f575f3fefd4cd43d320683285b1"
+  version "2.14.13"
+  sha256 arm: "cb0c8e9b8c68c91888a8e32eecf5375d864f5bbc5a69cd427e686f5055b8bd2e",
+         intel: "18db4331eab3a3fa1bcb801776bc92bfa8f1aa277d467f1e6b201b0109153aad"
 
   url "https://github.com/markrahq/markra/releases/download/v#{version}/Markra_#{version}_macos_#{arch}.dmg"
 
